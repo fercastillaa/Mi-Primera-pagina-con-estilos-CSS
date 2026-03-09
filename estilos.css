@@ -1,0 +1,18 @@
+h1{
+    color:darkslategrey;
+    text-align: center;
+}
+body{
+    background-color:grey;
+    text-align: center;
+}
+h2{
+text-align:center;
+    color:darkslategrey;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+}
+p{
+    font-size: 18pt;
+    color:teal;
+    text-align: center;
+}
